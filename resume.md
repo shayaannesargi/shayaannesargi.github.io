@@ -10,7 +10,7 @@
     </div>
     <div class="timeline-meta">Gainesville, FL • Honors Program</div>
     <div class="timeline-desc">Minor in Computer and Information Science and Engineering</div>
-    <div class="timeline-desc">GPA: 3.77/4.00 • SAT: 1550/1600</div>
+    <div class="timeline-desc">GPA: 3.82/4.00 • SAT: 1550/1600</div>
   </div>
 
   <div class="timeline-item">
