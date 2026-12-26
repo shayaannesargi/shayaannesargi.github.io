@@ -287,7 +287,8 @@ class MarkdownLoader {
         for (const fullPath of pathsToTry) {
             try {
                 console.log(`Trying to fetch: ${fullPath}`);
-                const response = await fetch(fullPath);
+                const cacheBustPath = `${fullPath}?v=${Date.now()}`;
+                const response = await fetch(cacheBustPath, { cache: 'no-store' });
                 if (response.ok) {
                     const markdown = await response.text();
                     const html = this.parseMarkdown(markdown);
